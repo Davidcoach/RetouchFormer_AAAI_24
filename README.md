@@ -23,12 +23,14 @@ This is the official code of **AAAI 2024**: *RetouchFormer: Semi-supervised High
 
 ## Pre-trained Weights
 
-We provide the trained checkpoint **`gen_best.pth`** via Baidu Netdisk:
+- **Preferred:** [Download `gen_best.pth` from Hugging Face](https://huggingface.co/Davidscut/RetouchFormer/resolve/main/gen_best.pth?download=true).
+- **Backup:** [Baidu Netdisk](https://pan.baidu.com/s/1eVgPN12KJN8GSdOw544ZdQ) (extraction code `reto`).
 
-- **Link:** <https://pan.baidu.com/s/1eVgPN12KJN8GSdOw544ZdQ>  
-- **Extraction code:** `reto`
+Place `gen_best.pth` in `release_model/` at the repository root. With the Hugging Face CLI installed, you can download it directly to that directory.
 
-> After download, place `gen_best.pth` under `release_model/` and reference it in your config or command line.
+```bash
+hf download Davidscut/RetouchFormer gen_best.pth --local-dir release_model
+```
 
 ------
 
@@ -88,5 +90,5 @@ To test RetouchFormer:
    Execute the testing script with:
 
    ```bash
-   python image_retouching.py
+   python img_retouching.py
    ```
